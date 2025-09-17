@@ -1,0 +1,444 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  line-height: 1.6;
+  background: #ffffff;
+  color: #1f1f44;
+}
+
+header {
+  position: relative;
+  height: 100vh;
+  background:   #b7b2eb;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #ffffff;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.navbar {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 40px;
+  background: #1f1f39;
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+}
+
+.navbar ul li {
+  margin: 0 15px;
+}
+
+.navbar ul li a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.navbar ul li a:hover,
+.navbar ul li a.active {
+  color:  #beb8f6;
+  border-bottom: 2px solid #6c63ff;
+}
+
+.intro h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.intro span {
+  color: #6c63ff;
+}
+
+.intro p {
+  font-size: 1.2rem;
+  margin: 8px 0;
+}
+
+.hero-buttons {
+  margin-top: 20px;
+}
+
+.hero-buttons button {
+  margin: 0 10px;
+  padding: 10px 20px;
+  border: none;
+  background: #6c63ff;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero-buttons button:hover {
+  background:   #1a1838;
+
+}
+
+section {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+#about {
+  padding: 60px 20px;
+  background: #beb8f6;
+  text-align: center;
+}
+
+.about-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.about-content img {
+  width: 220px;
+  border-radius: 50%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.about-content p {
+  text-align: justify;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #2c2c2c;
+}
+
+
+#skills {
+  background: linear-gradient(135deg, #beb8f6, #ecebff);
+}
+
+.skills-list {
+  max-width: 700px;
+  margin: auto;
+  text-align: left;
+}
+
+.skills-list details {
+  margin: 10px 0;
+  padding: 10px;
+  border: 1px solid #6c63ff;
+  border-radius: 7px;
+  cursor: pointer;
+  background: #fff;
+  transition: 0.3s ease;
+}
+
+.skills-list summary {
+  font-weight: bold;
+  font-size: 1.1em;
+  color: #6c63ff;
+  list-style: none;
+}
+
+.skills-list details[open] {
+  background: #e9e6ff;
+}
+
+#projects {
+  padding: 60px 20px;
+  background:#beb8f6 ;
+  text-align: center;
+}
+
+#projects h2 {
+  margin-bottom: 40px;
+  color: #1f1f39;
+}
+
+.project-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.card {
+  background: #a1a0e6;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  width: 45%; /* keeps two cards side by side */
+  text-align: left;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+.card details {
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.card summary {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #6c63ff;
+  list-style: none;
+  outline: none;
+  cursor: pointer;
+}
+
+.card summary::marker {
+  display: none;
+}
+
+.card summary::after {
+  content: " ▶";
+  font-size: 0.9rem;
+  color: #6c63ff;
+  transition: transform 0.3s ease;
+}
+
+.card details[open] summary::after {
+  content: " ▼";
+  color:  #1a1838;
+
+}
+
+.card details[open] summary {
+  color:  #1a1838;
+}
+
+.card details > *:not(summary) {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition: all 0.4s ease;
+}
+
+.card details[open] > *:not(summary) {
+  max-height: 600px;
+  opacity: 1;
+  margin-top: 10px;
+}
+
+.card p {
+  margin: 8px 0;
+  color: #2c2c2c;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.project-links {
+  margin-top: 10px;
+}
+
+.project-links a {
+  display: inline-block;
+  margin-right: 10px;
+  padding: 6px 14px;
+  font-size: 0.9rem;
+  border-radius: 6px;
+  text-decoration: none;
+  background: #1a1838;
+  color: #fff;
+  transition: background 0.3s ease;
+}
+
+.project-links a:hover {
+  background:  #1a1838;
+;
+}
+#certification {
+  padding: 60px 20px;
+  background: #beb8f6;
+  text-align: center;
+}
+
+#certification h2 {
+  margin-bottom: 40px;
+  color: #1f1f39;
+}
+
+.cert-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.cert-card {
+  background: #a1a0e6;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  width: 28%;
+  text-align: center;
+}
+
+.cert-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.cert-card h3 {
+  color: #1a1838;
+  margin-bottom: 8px;
+}
+
+.cert-card p {
+  font-size: 0.95rem;
+  color: #2c2c2c;
+}
+
+.cert-card a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 6px 14px;
+  font-size: 0.9rem;
+  border-radius: 6px;
+  text-decoration: none;
+  background: #1a1838;
+  color: #fff;
+  transition: background 0.3s ease;
+}
+
+.cert-card a:hover {
+  background: #6c63ff;
+}
+
+#resume {
+  background: linear-gradient(135deg, #beb8f6, #ffffff);
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #6c63ff;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background:   #1a1838;
+;
+}
+
+#contact {
+  background: linear-gradient(135deg,#beb8f6, #ecebff);
+}
+
+#contact p {
+  font-size: 1.1em;
+  margin: 10px 0;
+}
+
+#contact i {
+  margin-right: 8px;
+  color: #6c63ff;
+}
+
+#contact a {
+  color: #2c2c2c;
+  text-decoration: none;
+}
+
+#contact a:hover {
+  color:    #7873ba;
+;
+}
+
+#contact form {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 300px;
+  margin: auto;
+}
+
+form input, form textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+form button {
+  padding: 10px;
+  border: none;
+  background: #6c63ff;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background:   #1a1838;
+;
+}
+
+footer {
+  background: #1f1f39;
+  color: white;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.footer-links a {
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: #8189fb;
+}
+
+.footer-socials {
+  margin: 15px 0;
+}
+
+.footer-socials a {
+  color: #ffffff;
+  font-size: 1.5rem;
+  margin: 0 10px;
+  transition: color 0.3s;
+}
+
+.footer-socials a:hover {
+  color: #8189fb;
+}

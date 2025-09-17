@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prathiksha Rao Mane P | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+  <!-- Header Section -->
+  <header id="header">
+    <nav class="navbar">
+      <h2 class="logo">Prathiksha Rao Mane P</h2>
+      <ul>
+        <li><a href="#header" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certification">Certification</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+
+      </ul>
+    </nav>
+
+    <div class="intro">
+      <h1>Hello, I’m <span>Prathiksha Rao Mane P</span></h1>
+      <p>Passionate Web Developer | Aspiring Full Stack Developer</p>
+      <p>I create modern, responsive, and user-friendly web applications.</p>
+      <div class="hero-buttons">
+        <button onclick="scrollToSection('projects')">View My Work</button>
+        <button onclick="scrollToSection('contact')">Hire Me</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="about-content">
+      <img src="img.jpg" alt="Profile Photo">
+      <div>
+        <p>
+          I am a passionate Information Science graduate with a strong foundation in Java, HTML, CSS, JavaScript, and
+          the MERN stack.
+          I enjoy developing responsive, user-friendly, and efficient web applications.
+          My hands-on project experience includes building a <b>Hand Gesture Recognition System</b> using OpenCV and
+          MediaPipe, and a <b>Food Rescue Hub</b> leveraging the MERN stack for real-time food donation and scheduling.
+        </p>
+        <p>
+          I am eager to apply my technical expertise, problem-solving abilities, and continuous learning mindset to
+          contribute to impactful projects
+          and grow as a Full Stack Developer.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills-list">
+      <details>
+        <summary>Programming Languages</summary>
+        <p>C, Java</p>
+      </details>
+      <details>
+        <summary>Web Technologies</summary>
+        <p>HTML, CSS, JavaScript</p>
+      </details>
+      <details>
+        <summary>Developer Tools</summary>
+        <p>VS Code, Kaggle, LaTeX</p>
+      </details>
+      <details>
+        <summary>Databases</summary>
+        <p>Basic understanding of MongoDB</p>
+      </details>
+      <details>
+        <summary>Other Skills</summary>
+        <p>Basics of Artificial Intelligence</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project-cards">
+      <div class="card">
+        <details>
+          <summary>HANDEX: Hand Gesture Recognition System</summary>
+          <p>
+            Developed a real-time system using <b>OpenCV, MediaPipe, and Web APIs</b>
+            for accurate hand detection and seamless human-computer interaction.
+          </p>
+          <p>💻 <b>Tech Stack:</b> Python, HTML, CSS, JavaScript</p>
+          <p>🛠️ <b>Tools:</b> Jupyter Notebook, VS Code</p>
+          <div class="project-links">
+            <a href="https://github.com/yourgithub/handex" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+            <a href="#" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+          </div>
+        </details>
+      </div>
+
+      <div class="card">
+        <details>
+          <summary>Food Rescue Hub</summary>
+          <p>
+            A MERN-based application connecting food donors, NGOs, and receivers
+            for real-time food donation, pickup scheduling, and tracking.
+          </p>
+          <p>💻 <b>Tech Stack:</b> JavaScript, MongoDB, Express.js, React.js, Node.js</p>
+          <p>🛠️ <b>Tools:</b> VS Code, MongoDB</p>
+          <div class="project-links">
+            <a href="https://github.com/prathiksha-12/FOODRESCUEHUB.git" target="_blank"><i class="fab fa-github"></i>
+              GitHub</a>
+            <a href="#" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+  <!-- Certification Section -->
+  <section id="certification">
+    <h2>Certification</h2>
+    <div class="cert-cards">
+
+      <div class="cert-card">
+        <h3>Introduction to Generative AI Studio</h3>
+        <p>Google Cloud & Simplilearn | 2024</p>
+        <a href="images/C1.jpg" target="_blank"><i class="fas fa-external-link-alt"></i> View
+          Certificate</a>
+      </div>
+
+      <div class="cert-card">
+        <h3>Introduction to MERN Stack</h3>
+        <p>Simplilearn Skill Up | 2025</p>
+        <a href="images/C2.jpg" target="_blank"><i class="fas fa-external-link-alt"></i> View
+          Certificate</a>
+      </div>
+
+      <div class="cert-card">
+        <h3>Software Engineering Job Simulation</h3>
+        <p>Accenture & Forage | 2025</p>
+        <a href="images/C3.jpg" target="_blank">
+          <i class="fas fa-external-link-alt"></i> View Certificate
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- Resume Section -->
+  <section id="resume">
+    <h2>Resume</h2>
+    <p>You can download my resume below:</p>
+    <a href="PortF.pdf" class="btn" download><i class="fas fa-download"></i> Download Resume</a>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p><i class="fas fa-envelope"></i> <a href="mailto:prathiksharaomanep@gmail.com">prathiksharaomanep@gmail.com</a>
+    </p>
+    <p><i class="fas fa-phone"></i> <a href="tel:+917975305071">+91 79753 05071</a></p>
+    <p><i class="fab fa-linkedin"></i> <a
+        href="https://www.linkedin.com/in/prathiksha-rao-mane-p-3350562b3?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+        target="_blank">LinkedIn</a></p>
+
+    <form action="https://formspree.io/f/xblaqryp" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <h3>Prathiksha Rao Mane P</h3>
+      <p>Passionate Web Developer | Open to Opportunities</p>
+      <ul class="footer-links">
+        <li><a href="#header">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certification">Certification</a></li>
+        <li><a href="#contact">Contact</a></li>
+
+      </ul>
+      <div class="footer-socials">
+        <a href="https://www.linkedin.com/in/prathiksha-rao-mane-p-3350562b3?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+          target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="https://github.com/prathiksha-12" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="mailto:pratikshar20041@gmail.com"><i class="fas fa-envelope"></i></a>
+      </div>
+      <p>© <span id="year"></span> Prathiksha Rao Mane P | All Rights Reserved</p>
+    </div>
+  </footer>
+
+  <script>
+    // Smooth scroll function
+    function scrollToSection(id) {
+      document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+    }
+    // Auto-update footer year
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+
+</html>

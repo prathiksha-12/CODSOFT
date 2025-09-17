@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learning Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">LearnHub</div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <h1>Start Your Learning Journey</h1>
+      <p>Discover new skills, master topics, and achieve your goals with our expert-led courses.</p>
+      <a href="#courses" class="btn">Get Started</a>
+    </div>
+    <div class="hero-image">
+      <img src="https://img.freepik.com/free-vector/online-tutorials-concept_52683-37480.jpg" alt="Learning Illustration">
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <h2>About Us</h2>
+    <p>At LearnHub, our mission is to make learning accessible and engaging for everyone. We provide expertly curated courses in web development, programming, and technology, helping learners build real-world skills and advance their careers.</p>
+    <p>Our team of educators and developers ensures each course is practical, interactive, and up-to-date with the latest industry trends.</p>
+  </section>
+
+  <section class="courses" id="courses">
+    <h2>Our Courses</h2>
+    <div class="search-bar">
+  <input type="text" id="searchInput" placeholder="Search for a course...">
+</div>
+
+    <div class="course-cards">
+      <div class="course-card">
+  <img src="https://img.icons8.com/color/96/html-5--v1.png" alt="HTML & CSS">
+  <h3>HTML & CSS</h3>
+  <p>Learn the basics of web design and development.</p>
+  <a href="html-css.html" class="btn">View Details</a>
+</div>
+
+      <div class="course-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/5968/5968292.png" alt="JavaScript">
+        <h3>JavaScript Essentials</h3>
+        <p>Understand the fundamentals of JavaScript to make interactive web pages.</p>
+      <a href="javascript.html" class="btn">View Details</a>
+      </div>
+      <div class="course-card">
+<img src="https://cdn-icons-png.flaticon.com/512/1126/1126012.png" alt="React Logo">
+        <h3>React for Beginners</h3>
+        <p>Build dynamic user interfaces using React and learn component-based development.</p>
+      <a href="react.html" class="btn">View Details</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials" id="testimonials">
+  <h2>What Our Students Say</h2>
+  <div class="testimonial-cards">
+    <div class="testimonial-card">
+      <p>"LearnHub helped me kickstart my web development career. The courses are well-structured and easy to follow."</p>
+      <h4>- Priya S.</h4>
+    </div>
+    <div class="testimonial-card">
+      <p>"The instructors are amazing! I learned HTML, CSS, and JavaScript in just a few weeks."</p>
+      <h4>- Rahul K.</h4>
+    </div>
+    <div class="testimonial-card">
+      <p>"I love the interactive lessons. LearnHub made learning fun and practical."</p>
+      <h4>- Ananya M.</h4>
+    </div>
+  </div>
+</section>
+<section class="faq" id="faq">
+  <h2>Frequently Asked Questions</h2>
+  <div class="faq-item">
+    <button class="faq-question">What is LearnHub?</button>
+    <div class="faq-answer">
+      <p>LearnHub is an online learning platform offering courses in web development, programming, and technology for beginners and professionals.</p>
+    </div>
+  </div>
+  <div class="faq-item">
+    <button class="faq-question">Are the courses free?</button>
+    <div class="faq-answer">
+      <p>Some courses are free, and others are premium. We offer high-quality content at affordable prices.</p>
+    </div>
+  </div>
+  <div class="faq-item">
+    <button class="faq-question">Do I get a certificate?</button>
+    <div class="faq-answer">
+      <p>Yes! Upon completing a course, you will receive a certificate of completion.</p>
+    </div>
+  </div>
+</section>
+
+  <section class="contact" id="contact">
+  <h2>Contact Us</h2>
+  <p>Have questions or want to get in touch? Send us a message and we’ll respond as soon as possible.</p>
+  <form class="contact-form">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message" rows="5" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+
+  <footer id="contact">
+    <div class="footer-container">
+      <div class="subscribe">
+        <p>Subscribe for Updates</p>
+        <form>
+          <input type="email" placeholder="Enter your email">
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+      <p class="copyright">&copy; 2025 LearnHub. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+ 
+<script>
+  const searchInput = document.getElementById('searchInput');
+  const courseCards = document.querySelectorAll('.course-card');
+
+  searchInput.addEventListener('keyup', function() {
+    const filter = searchInput.value.toLowerCase();
+
+    courseCards.forEach(card => {
+      const title = card.querySelector('h3').textContent.toLowerCase();
+      const desc = card.querySelector('p').textContent.toLowerCase();
+      if (title.includes(filter) || desc.includes(filter)) {
+        card.style.display = "block";
+      } else {
+        card.style.display = "none";
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
+
